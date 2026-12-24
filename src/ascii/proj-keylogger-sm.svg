@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="148" viewBox="0 0 560 148" role="img" aria-labelledby="title">
+<title id="title">webhook-keylogger — Estudo sobre registro de teclas e privacidade.</title>
+<style>
+text {font-family:'DejaVu Sans Mono',Consolas,monospace}
+.heading {font-family:Arial,'Liberation Sans',sans-serif;font-weight:700;letter-spacing:-1px}
+
+.meter{animation:level 1.8s ease-in-out infinite;transform-origin:0 10px}@keyframes level{50%{transform:scaleY(.38)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="frame"><rect width="560" height="148" rx="16"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="560" height="148" fill="#0a1625"/>
+<g transform="translate(22 24) scale(3)"><path fill="#ffbb82" d="M1 4h21v1H1zM1 5h1v1H1zM21 5h1v1H21zM1 6h1v1H1zM21 6h1v1H21zM1 7h1v1H1zM4 7h2v1H4zM7 7h2v1H7zM10 7h2v1H10zM13 7h2v1H13zM16 7h2v1H16zM21 7h1v1H21zM1 8h1v1H1zM4 8h2v1H4zM7 8h2v1H7zM10 8h2v1H10zM13 8h2v1H13zM16 8h2v1H16zM21 8h1v1H21zM1 9h1v1H1zM21 9h1v1H21zM1 10h1v1H1zM5 10h2v1H5zM8 10h2v1H8zM11 10h2v1H11zM14 10h2v1H14zM17 10h2v1H17zM21 10h1v1H21zM1 11h1v1H1zM5 11h2v1H5zM8 11h2v1H8zM11 11h2v1H11zM14 11h2v1H14zM17 11h2v1H17zM21 11h1v1H21zM1 12h1v1H1zM21 12h1v1H21zM1 13h1v1H1zM21 13h1v1H21zM1 14h1v1H1zM7 14h9v1H7zM21 14h1v1H21zM1 15h1v1H1zM21 15h1v1H21zM1 16h1v1H1zM21 16h1v1H21zM1 17h21v1H1z"/><path fill="#0a1625" d="M2 5h19v1H2zM2 6h19v1H2zM2 7h2v1H2zM6 7h1v1H6zM9 7h1v1H9zM12 7h1v1H12zM15 7h1v1H15zM18 7h3v1H18zM2 8h2v1H2zM6 8h1v1H6zM9 8h1v1H9zM12 8h1v1H12zM15 8h1v1H15zM18 8h3v1H18zM2 9h19v1H2zM2 10h3v1H2zM7 10h1v1H7zM10 10h1v1H10zM13 10h1v1H13zM16 10h1v1H16zM19 10h2v1H19zM2 11h3v1H2zM7 11h1v1H7zM10 11h1v1H10zM13 11h1v1H13zM16 11h1v1H16zM19 11h2v1H19zM2 12h19v1H2zM2 13h19v1H2zM2 14h5v1H2zM16 14h5v1H16zM2 15h19v1H2zM2 16h19v1H2z"/></g><text x="108" y="60" font-size="30" fill="#f6f7e9" class="heading" text-anchor="start">webhook-keylogger</text><path transform="translate(507 42)" d="M0 13L13 0M1 0H13V12" stroke="#ffbb82" stroke-width="2" fill="none"/><text x="24" y="115" font-size="18" fill="#f6f7e9" class="mono" text-anchor="start">Estudo sobre registro de teclas e privacidade.</text>
+</g>
+<rect x=".5" y=".5" width="559" height="147" rx="16" fill="none" stroke="#23374a"/>
+</svg>

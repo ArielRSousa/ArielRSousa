@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="148" viewBox="0 0 560 148" role="img" aria-labelledby="title">
+<title id="title">Linkedin-Bot — Busca perfis e envia convites personalizados.</title>
+<style>
+text {font-family:'DejaVu Sans Mono',Consolas,monospace}
+.heading {font-family:Arial,'Liberation Sans',sans-serif;font-weight:700;letter-spacing:-1px}
+
+.meter{animation:level 1.8s ease-in-out infinite;transform-origin:0 10px}@keyframes level{50%{transform:scaleY(.38)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="frame"><rect width="560" height="148" rx="16"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="560" height="148" fill="#0a1625"/>
+<g transform="translate(22 24) scale(3)"><path fill="#beabff" d="M8 10h5v1H8zM17 10h1v1H17zM8 9h5v1H8zM14 9h7v1H14zM4 8h1v1H4zM8 8h1v1H8zM10 8h1v1H10zM13 8h4v1H13zM18 8h3v1H18zM1 7h7v1H1zM13 7h2v1H13zM20 7h2v1H20zM1 6h3v1H1zM5 6h3v1H5zM13 6h2v1H13zM20 6h2v1H20zM0 5h2v1H0zM7 5h2v1H7zM13 5h2v1H13zM20 5h2v1H20zM0 4h2v1H0zM7 4h2v1H7zM14 4h3v1H14zM18 4h3v1H18zM4 0h1v1H4zM1 1h7v1H1zM1 2h3v1H1zM5 2h3v1H5zM17 2h1v1H17zM0 3h2v1H0zM7 3h2v1H7zM14 3h7v1H14zM8 11h5v1H8zM10 12h1v1H10zM7 13h7v1H7zM7 14h3v1H7zM11 14h3v1H11zM6 15h2v1H6zM13 15h2v1H13zM6 16h2v1H6zM13 16h2v1H13zM6 17h2v1H6zM13 17h2v1H13zM7 18h3v1H7zM11 18h3v1H11zM7 19h7v1H7zM10 20h1v1H10z"/><path fill="#0a1625" d="M17 8h1v1H17zM15 7h5v1H15zM4 6h1v1H4zM15 6h5v1H15zM2 5h5v1H2zM15 5h5v1H15zM2 4h5v1H2zM17 4h1v1H17zM4 2h1v1H4zM2 3h5v1H2zM10 14h1v1H10zM8 15h5v1H8zM8 16h5v1H8zM8 17h5v1H8zM10 18h1v1H10z"/></g><text x="108" y="60" font-size="30" fill="#f6f7e9" class="heading" text-anchor="start">Linkedin-Bot</text><path transform="translate(507 42)" d="M0 13L13 0M1 0H13V12" stroke="#beabff" stroke-width="2" fill="none"/><text x="24" y="115" font-size="18" fill="#f6f7e9" class="mono" text-anchor="start">Busca perfis e envia convites personalizados.</text>
+</g>
+<rect x=".5" y=".5" width="559" height="147" rx="16" fill="none" stroke="#23374a"/>
+</svg>

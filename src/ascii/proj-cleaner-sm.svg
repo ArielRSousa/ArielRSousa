@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="148" viewBox="0 0 560 148" role="img" aria-labelledby="title">
+<title id="title">ChatGPT Cleaner — Filtra e arquiva conversas em lote.</title>
+<style>
+text {font-family:'DejaVu Sans Mono',Consolas,monospace}
+.heading {font-family:Arial,'Liberation Sans',sans-serif;font-weight:700;letter-spacing:-1px}
+
+.meter{animation:level 1.8s ease-in-out infinite;transform-origin:0 10px}@keyframes level{50%{transform:scaleY(.38)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="frame"><rect width="560" height="148" rx="16"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="560" height="148" fill="#0a1625"/>
+<g transform="translate(22 24) scale(3)"><path fill="#92c6ff" d="M0 3h16v1H0zM17 3h5v1H17zM0 4h16v1H0zM19 4h1v1H19zM0 5h2v1H0zM14 5h2v1H14zM19 5h1v1H19zM0 6h2v1H0zM14 6h2v1H14zM0 7h2v1H0zM4 7h16v1H4zM0 8h2v1H0zM4 8h16v1H4zM0 9h2v1H0zM4 9h2v1H4zM18 9h2v1H18zM0 10h2v1H0zM4 10h2v1H4zM18 10h2v1H18zM0 11h6v1H0zM8 11h8v1H8zM18 11h2v1H18zM0 12h6v1H0zM8 12h8v1H8zM18 12h2v1H18zM2 13h4v1H2zM18 13h2v1H18zM2 14h4v1H2zM18 14h2v1H18zM4 15h16v1H4zM4 16h16v1H4zM6 17h3v1H6zM6 18h3v1H6zM19 1h1v1H19zM19 2h1v1H19z"/><path fill="#0a1625" d="M2 5h12v1H2zM2 6h12v1H2zM2 7h2v1H2zM2 8h2v1H2zM2 9h2v1H2zM6 9h12v1H6zM2 10h2v1H2zM6 10h12v1H6zM6 11h2v1H6zM16 11h2v1H16zM6 12h2v1H6zM16 12h2v1H16zM6 13h12v1H6zM6 14h12v1H6z"/></g><text x="108" y="60" font-size="30" fill="#f6f7e9" class="heading" text-anchor="start">ChatGPT Cleaner</text><text x="359" y="57" font-size="16" fill="#92c6ff" class="mono" text-anchor="start">FORK</text><path transform="translate(507 42)" d="M0 13L13 0M1 0H13V12" stroke="#92c6ff" stroke-width="2" fill="none"/><text x="24" y="115" font-size="18" fill="#f6f7e9" class="mono" text-anchor="start">Filtra e arquiva conversas em lote.</text>
+</g>
+<rect x=".5" y=".5" width="559" height="147" rx="16" fill="none" stroke="#23374a"/>
+</svg>
