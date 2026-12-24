@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="208" viewBox="0 0 880 208" role="img" aria-labelledby="title">
+<title id="title">moneyCash — Ganhos, gastos e saldo em um só lugar. Relatórios financeiros e chatbot em um app Streamlit.</title>
+<style>text{font-family:'DejaVu Sans Mono',Consolas,monospace}.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<rect x=".5" y=".5" width="879" height="207" rx="10" fill="#0b100d" stroke="#27352b"/>
+<text x="32" y="32" font-size="13" fill="#81927f">03 / PROJETO</text><text x="32" y="76" font-size="27" fill="#edf5ea">moneyCash</text><text x="828" y="76" font-size="26" fill="#79e359">↗</text><text x="32" y="113" font-size="17" fill="#c6d0c3">Ganhos, gastos e saldo em um só lugar.</text><text x="32" y="141" font-size="17" fill="#c6d0c3">Relatórios financeiros e chatbot em um app Streamlit.</text><text x="32" y="181" font-size="13" fill="#79e359">PYTHON / STREAMLIT</text>
+</svg>

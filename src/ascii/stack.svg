@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-labelledby="title">
+<title id="title">Tecnologias: Java, Python, JavaScript, HTML, CSS, Django, React, Node.js, Git, MySQL e Linux</title>
+<style>text{font-family:'DejaVu Sans Mono',Consolas,monospace}.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<rect x=".5" y=".5" width="879" height="195" rx="10" fill="#0b100d" stroke="#27352b"/>
+<text x="32" y="35" font-size="16" fill="#79e359">$ ls tecnologias/</text><text x="32" y="82" font-size="13" fill="#81927f">LINGUAGENS</text><text x="210" y="82" font-size="17" fill="#c6d0c3">Java · Python · JavaScript · HTML · CSS</text><text x="32" y="122" font-size="13" fill="#81927f">WEB</text><text x="210" y="122" font-size="17" fill="#c6d0c3">Django · React · Node.js</text><text x="32" y="162" font-size="13" fill="#81927f">FERRAMENTAS</text><text x="210" y="162" font-size="17" fill="#c6d0c3">Git · MySQL · Linux</text>
+</svg>
