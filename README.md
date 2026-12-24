@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./src/ascii/hero.svg?v=orla3" width="100%" alt="Ariel Sousa — Desenvolvedor Full Stack e Analista de Segurança" />
+  <img src="./src/ascii/hero.svg?v=orla4" width="100%" alt="Ariel Sousa — Desenvolvedor Full Stack &amp; Analista de Segurança" />
 </p>
 
 <p align="center">
