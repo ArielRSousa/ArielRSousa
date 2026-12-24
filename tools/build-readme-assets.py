@@ -217,13 +217,12 @@ security_groups = [
         ('sonarqubeserver', 'SonarQube'), ('snyk', 'Snyk'), ('trivy', 'Trivy'),
         ('dependabot', 'Dependabot'), ('vault', 'Vault'), ('docker', 'Docker'),
     ]),
-    ('SOC e monitoramento', '#ffc784', [
-        ('wazuh', 'Wazuh'), ('datadog', 'Datadog Cloud SIEM'), ('grafana', 'Grafana'),
-    ]),
 ]
 
-
-soc_references = [
+soc_categories = [
+    ('SIEM e painéis', [
+        ('wazuh', 'Wazuh'), ('datadog', 'Datadog Cloud SIEM'), ('grafana', 'Grafana'),
+    ]),
     ('Logs e eventos', [
         ('splunk', 'Splunk'), ('elasticstack', 'Elastic Stack'), ('graylog', 'Graylog'),
     ]),
@@ -258,12 +257,12 @@ def security_section(heading, color, tools, top, width, mobile):
     return section, top + 76 + ((len(tools)+cols-1)//cols)*99
 
 
-def reference_section(top, width, mobile):
+def soc_section(top, width, mobile):
     section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>'
-    section += text(26, top+45, 'Ferramentas de referência em SOC', 25, '#92c6ff', heading=True)
+    section += text(26, top+45, 'SOC e monitoramento', 26, '#ffc784', heading=True)
     left = 18 if mobile else 258
     y = top+65
-    for category, tools in soc_references:
+    for category, tools in soc_categories:
         section += text(26, y+(19 if mobile else 47), category, 19, WHITE)
         if mobile:
             y += 40
@@ -293,12 +292,12 @@ for small in (False, True):
         section, height = security_section(heading, color, tools, height, w, small)
         body += section
         title += '. ' + heading + ': ' + ', '.join(label for _, label in tools)
-    references, height = reference_section(height, w, small)
-    title += '. Referências para SOC. ' + '. '.join(
+    soc, height = soc_section(height, w, small)
+    title += '. SOC e monitoramento. ' + '. '.join(
         category + ': ' + ', '.join(label for _, label in items)
-        for category, items in soc_references
+        for category, items in soc_categories
     )
-    card('stack-soc-sm' if small else 'stack-soc', title, height, body+references, w)
+    card('stack-soc-sm' if small else 'stack-soc', title, height, body+soc, w)
 
 # A paper plane flies back out over the water.
 p = Pixels()

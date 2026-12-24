@@ -25,7 +25,7 @@ No Ceará, participo do desenvolvimento do **Tech Fortaleza** e do portal da **C
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 720px)" srcset="./src/ascii/stack-soc-sm.svg" /><img src="./src/ascii/stack-soc.svg" width="100%" alt="Tecnologias: Rust, Go, C#, Java, Python, TypeScript, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Django, .NET, Node.js, Bun, Streamlit, discord.js, pandas, MySQL, MongoDB, Supabase, Prisma, Bash, Linux, Git, GitHub Actions. Segurança e pentest: Burp Suite, ZAP, Nmap, Metasploit, Wireshark e Kali Linux. DevSecOps: SonarQube, Snyk, Trivy, Dependabot, Vault e Docker. SOC e monitoramento: Wazuh, Datadog Cloud SIEM e Grafana. Referências para SOC. Logs e eventos: Splunk, Elastic Stack e Graylog. Detecção e análise: Snort, Falco e VirusTotal. Métricas e alertas: Prometheus, Netdata e PagerDuty." /></picture>
+  <picture><source media="(max-width: 720px)" srcset="./src/ascii/stack-soc-sm.svg?v=2" /><img src="./src/ascii/stack-soc.svg?v=2" width="100%" alt="Tecnologias: Rust, Go, C#, Java, Python, TypeScript, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Django, .NET, Node.js, Bun, Streamlit, discord.js, pandas, MySQL, MongoDB, Supabase, Prisma, Bash, Linux, Git, GitHub Actions. Segurança e pentest: Burp Suite, ZAP, Nmap, Metasploit, Wireshark e Kali Linux. DevSecOps: SonarQube, Snyk, Trivy, Dependabot, Vault e Docker. SOC e monitoramento. SIEM e painéis: Wazuh, Datadog Cloud SIEM e Grafana. Logs e eventos: Splunk, Elastic Stack e Graylog. Detecção e análise: Snort, Falco e VirusTotal. Métricas e alertas: Prometheus, Netdata e PagerDuty." /></picture>
 </p>
 
 <p align="center">
