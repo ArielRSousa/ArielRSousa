@@ -87,8 +87,10 @@ hero += text(47, 51, '@ArielRSousa', 19, MINT)
 hero += nameplate('ARIEL', 84, WHITE, '#a6c4be', '#264256')
 hero += nameplate('SOUSA', 194, MINT, '#30b99b', '#144853')
 hero += group(box(461, 263, 34, 11, MINT), 'cursor')
-hero += text(46, 351, 'Desenvolvedor Full Stack', 24)
-card('hero', 'Ariel Sousa — Desenvolvedor Full Stack', 400, hero, defs=defs)
+roles = ('Desenvolvedor Full Stack', 'Analista de Segurança')
+hero += text(46, 330, roles[0], 26, WHITE)
+hero += text(46, 368, roles[1], 26, MINT)
+card('hero', 'Ariel Sousa — ' + ' e '.join(roles), 400, hero, defs=defs)
 
 
 def arrow(x, y, color):

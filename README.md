@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./src/ascii/hero.svg?v=orla2" width="100%" alt="Ariel Sousa — Desenvolvedor Full Stack" />
+  <img src="./src/ascii/hero.svg?v=orla3" width="100%" alt="Ariel Sousa — Desenvolvedor Full Stack e Analista de Segurança" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="https://instagram.com/dev.ariels"><img src="./src/ascii/btn-instagram.svg?v=orla1" width="152" alt="Instagram @dev.ariels" /></a>
 </p>
 
-Desenvolvo **aplicações web, APIs e automações**. Ao revisar código, verifico como as integrações tratam dados sensíveis e protegem credenciais.
+Sou **Desenvolvedor Full Stack** e **Analista de Segurança**, com foco em **DevSecOps** e **pentest**. Desenvolvo aplicações web, APIs e automações. Nas revisões de código, avalio como as integrações tratam dados sensíveis e protegem credenciais.
 
 No Ceará, participo do desenvolvimento do **Tech Fortaleza** e do portal da **CODA.CE**.
 
