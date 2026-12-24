@@ -1,9 +1,9 @@
 <p align="center">
   <img src="./src/ascii/hero.svg" width="100%" alt="Ariel Sousa — desenvolvimento de software, segurança e automação. Escrevo código, exploro sistemas e aprendo construindo." />
-  <a href="https://github.com/ArielRSousa"><img src="./src/ascii/btn-github.svg" width="190" height="48" alt="GitHub de Ariel Sousa" /></a>
-  <a href="https://www.linkedin.com/in/ariel-sousa/"><img src="./src/ascii/btn-linkedin.svg" width="190" height="48" alt="LinkedIn de Ariel Sousa" /></a>
-  <a href="mailto:contatoarielsousa@gmail.com"><img src="./src/ascii/btn-email.svg" width="190" height="48" alt="Enviar email para Ariel Sousa" /></a>
-  <a href="https://instagram.com/dev.ariels"><img src="./src/ascii/btn-instagram.svg" width="190" height="48" alt="Instagram @dev.ariels" /></a>
+  <a href="https://github.com/ArielRSousa"><img src="./src/ascii/btn-github.svg?v=0443235" width="190" height="48" alt="GitHub de Ariel Sousa" /></a>
+  <a href="https://www.linkedin.com/in/ariel-sousa/"><img src="./src/ascii/btn-linkedin.svg?v=0443235" width="190" height="48" alt="LinkedIn de Ariel Sousa" /></a>
+  <a href="mailto:contatoarielsousa@gmail.com"><img src="./src/ascii/btn-email.svg?v=0443235" width="190" height="48" alt="Enviar email para Ariel Sousa" /></a>
+  <a href="https://instagram.com/dev.ariels"><img src="./src/ascii/btn-instagram.svg?v=0443235" width="190" height="48" alt="Instagram @dev.ariels" /></a>
 </p>
 
 <p align="center">
