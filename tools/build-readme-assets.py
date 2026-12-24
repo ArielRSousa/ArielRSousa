@@ -266,7 +266,7 @@ stack = [
 ]
 
 
-def stack_icon(slug, label, x, y, size):
+def stack_item(slug, label, x, center, mobile):
     directory = OUT.parent / 'icons'
     path = directory / f'{slug}.svg'
     if not path.exists():
@@ -274,31 +274,34 @@ def stack_icon(slug, label, x, y, size):
     icon = path.read_text()
     view_box = fromstring(icon).attrib["viewBox"]
     paths = icon.split('>', 1)[1].split('</svg>')[0]
-    # The Splunk wordmark is much wider than it is tall.
-    size_px = 82 if slug == 'splunk' else 44
-    mark = (f'<svg x="{x-size_px//2}" y="{y+22-size_px//2}" width="{size_px}" height="{size_px}" '
+    # Allow for the wide Splunk wordmark while keeping the other labels aligned.
+    size = 50 if slug == 'splunk' else 28
+    mark = (f'<svg x="{x}" y="{center-size//2}" width="{size}" height="{size}" '
             f'viewBox="{view_box}" fill="#e2eeee" color="#e2eeee">{paths}</svg>')
-    return mark + text(x, y+69, label, size, MUTED, align='middle')
+    return mark + text(x+size+9, center+6, label, 18 if mobile else 17, MUTED)
 
 
 def stack_section(heading, color, categories, top, width, mobile):
-    section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>' if top else ''
-    section += text(26, top+45, heading, 26, color, heading=True)
+    section = f'<path d="M24 {top}H{width-24}" stroke="#23374a"/>' if top else ''
+    section += text(24, top+34, heading, 25, color, heading=True)
     if not top:
-        section += text(width-26, 43, '$ ls ~/stack', 17, MINT, align='end')
-    left = 18 if mobile else 258
-    y = top+65
+        section += text(width-24, 33, '$ ls ~/stack', 16, MINT, align='end')
+    # The middle column needs extra room for Datadog Cloud SIEM.
+    columns = (20, 175, 393) if mobile else (258, 454, 685)
+    row_height = 42
+    y = top+44
     for category, tools in categories:
-        rows = (len(tools)+2)//3
-        section += text(26, y+(19 if mobile else 47+53*(rows-1)), category, 19, WHITE)
+        rows = (len(tools)+len(columns)-1)//len(columns)
+        baseline = y + (23 if mobile else rows*row_height//2+6)
+        section += text(24, baseline, category, 19 if mobile else 17, WHITE)
         if mobile:
-            y += 40
+            y += 31
         for i, (slug, label) in enumerate(tools):
-            row, col = divmod(i, 3)
-            x = round(left + (col+.5)*(width-18-left)/3)
-            section += stack_icon(slug, label, x, y+6+row*106, 17 if mobile else 16)
-        y += rows*106
-    return section, y
+            row, col = divmod(i, len(columns))
+            center = y + row*row_height + row_height//2
+            section += stack_item(slug, label, columns[col], center, mobile)
+        y += rows*row_height
+    return section, y+11
 
 
 def stack_description():
@@ -317,7 +320,8 @@ for small in (False, True):
     for heading, color, categories in stack:
         section, height = stack_section(heading, color, categories, height, width, small)
         body += section
-    card('stack-categories-sm' if small else 'stack-categories', stack_description(), height, body, width)
+    card('stack-compact-sm' if small else 'stack-compact', stack_description(), height, body, width,
+         style='text.mono[text-anchor="start"]{font-family:Arial,"Liberation Sans",sans-serif}')
 
 
 # A paper plane flies back out over the water.
