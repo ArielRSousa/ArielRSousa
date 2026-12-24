@@ -81,8 +81,13 @@ hero += text(51, 495, 'Estudo design seguro e hacking ético.', 18)
 hero += text(51, 577, '$', 18, GREEN) + '<rect class="cursor" x="74" y="561" width="10" height="20" fill="#a6ef97"/>'
 hero += '<rect x="1" y="53" width="878" height="555" fill="url(#scan)"/>'
 card('hero', 'Ariel Sousa — desenvolvimento e segurança', 610, hero)
-for name, label in [('github', 'GitHub ↗'), ('linkedin', 'LinkedIn ↗'), ('email', 'Email ↗'), ('instagram', 'Instagram ↗')]:
-    card('btn-'+name, label, 48, text(24, 30, '> '+label.lower(), 16), 190)
+for name in ['github', 'linkedin', 'email', 'instagram']:
+    icon = 'envelope' if name == 'email' else name
+    svg = (OUT.parent/'icons/social'/f'{icon}.svg').read_text()
+    paths = svg.split('>', 1)[1].split('</svg>')[0]
+    button = f'<g transform="translate(18 14) scale(1.25)" fill="#eeeeee">{paths}</g>'
+    button += text(50, 30, name, 16) + text(156, 30, '↗', 16)
+    card('btn-'+name, name+' ↗', 48, button, 190)
 
 projects = [
  ('watranscribe', 'WATranscribe', 'Seus áudios do WhatsApp, por escrito.', 'Sem login extra, token ou API key.', 'JAVASCRIPT / WHATSAPP'),
