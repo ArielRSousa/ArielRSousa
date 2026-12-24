@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ArielRSousa"><img src="./src/ascii/btn-github.svg?v=orla1" width="152" alt="GitHub de Ariel Sousa" /></a>
-  <a href="https://www.linkedin.com/in/ariel-sousa/"><img src="./src/ascii/btn-linkedin.svg?v=orla1" width="152" alt="LinkedIn de Ariel Sousa" /></a>
-  <a href="mailto:contatoarielsousa@gmail.com"><img src="./src/ascii/btn-email.svg?v=orla1" width="152" alt="Enviar email para Ariel Sousa" /></a>
-  <a href="https://instagram.com/dev.ariels"><img src="./src/ascii/btn-instagram.svg?v=orla1" width="152" alt="Instagram @dev.ariels" /></a>
+  <a href="https://github.com/ArielRSousa"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 899px)" srcset="./src/ascii/btn-github.svg?v=orla1" width="48%" /><img src="./src/ascii/btn-github.svg?v=orla1" width="24%" alt="GitHub de Ariel Sousa" /></picture></a>
+  <a href="https://www.linkedin.com/in/ariel-sousa/"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 899px)" srcset="./src/ascii/btn-linkedin.svg?v=orla1" width="48%" /><img src="./src/ascii/btn-linkedin.svg?v=orla1" width="24%" alt="LinkedIn de Ariel Sousa" /></picture></a>
+  <a href="mailto:contatoarielsousa@gmail.com"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 899px)" srcset="./src/ascii/btn-email.svg?v=orla1" width="48%" /><img src="./src/ascii/btn-email.svg?v=orla1" width="24%" alt="Enviar email para Ariel Sousa" /></picture></a>
+  <a href="https://instagram.com/dev.ariels"><picture><source media="(max-width: 599px), (min-width: 768px) and (max-width: 899px)" srcset="./src/ascii/btn-instagram.svg?v=orla1" width="48%" /><img src="./src/ascii/btn-instagram.svg?v=orla1" width="24%" alt="Instagram @dev.ariels" /></picture></a>
 </p>
 
 Sou **Desenvolvedor Full Stack** e **Analista de Segurança**, com foco em **DevSecOps** e **pentest**. Desenvolvo aplicações web, APIs e automações. Nas revisões de código, avalio como as integrações tratam dados sensíveis e protegem credenciais.
