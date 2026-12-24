@@ -2,6 +2,7 @@
 from html import escape
 from pathlib import Path
 from textwrap import wrap
+from xml.etree.ElementTree import fromstring
 
 from coast import Pixels, box, coast, group, lighthouse, workstation, stars
 
@@ -201,103 +202,123 @@ for i, (slug, title, ink, desc) in enumerate(projects):
              style='.meter{animation:level 1.8s ease-in-out infinite;transform-origin:0 10px}@keyframes level{50%{transform:scaleY(.38)}}')
 
 
-icons = (
-    'rust go csharp java python typescript javascript html5 css3 '
-    'react nextjs tailwindcss django dotnetcore nodejs bun streamlit discordjs '
-    'pandas mysql mongodb supabase prisma bash linux git githubactions'
-).split()
-labels = "Rust Go C# Java Python TypeScript JavaScript HTML5 CSS3 React Next.js Tailwind Django .NET Node.js Bun Streamlit discord.js pandas MySQL MongoDB Supabase Prisma Bash Linux Git Actions".split()
-
-security_groups = [
+# Both layouts and their accessible descriptions share the same categories.
+stack = [
+    ('Desenvolvimento', WHITE, [
+        ('Linguagens', [
+            ('rust', 'Rust'), ('go', 'Go'), ('csharp', 'C#'),
+            ('java', 'Java'), ('python', 'Python'), ('javascript', 'JavaScript'),
+        ]),
+        ('Marcação e estilos', [
+            ('html5', 'HTML5'), ('css3', 'CSS3'), ('tailwindcss', 'Tailwind CSS'),
+        ]),
+        ('Front-end', [
+            ('typescript', 'TypeScript'), ('react', 'React'), ('nextjs', 'Next.js'),
+        ]),
+        ('Back-end', [
+            ('nodejs', 'Node.js'), ('django', 'Django'), ('dotnetcore', '.NET'),
+        ]),
+    ]),
+    ('Dados e automação', '#92c6ff', [
+        ('Bancos de dados', [
+            ('mysql', 'MySQL'), ('mongodb', 'MongoDB'), ('supabase', 'Supabase'),
+        ]),
+        ('Acesso e análise', [
+            ('prisma', 'Prisma'), ('pandas', 'pandas'), ('streamlit', 'Streamlit'),
+        ]),
+        ('Scripts e bots', [
+            ('bash', 'Bash'), ('bun', 'Bun'), ('discordjs', 'discord.js'),
+        ]),
+        ('Ambiente e CI', [
+            ('linux', 'Linux'), ('git', 'Git'), ('githubactions', 'GitHub Actions'),
+        ]),
+    ]),
     ('Segurança e pentest', MINT, [
-        ('burpsuite', 'Burp Suite'), ('zap', 'ZAP'), ('nmap', 'Nmap'),
-        ('metasploit', 'Metasploit'), ('wireshark', 'Wireshark'), ('kalilinux', 'Kali Linux'),
+        ('Análise de tráfego', [
+            ('burpsuite', 'Burp Suite'), ('zap', 'ZAP'), ('wireshark', 'Wireshark'),
+        ]),
+        ('Pentest', [
+            ('nmap', 'Nmap'), ('metasploit', 'Metasploit'), ('kalilinux', 'Kali Linux'),
+        ]),
     ]),
     ('DevSecOps', '#c6b3ff', [
-        ('sonarqubeserver', 'SonarQube'), ('snyk', 'Snyk'), ('trivy', 'Trivy'),
-        ('dependabot', 'Dependabot'), ('vault', 'Vault'), ('docker', 'Docker'),
+        ('Análise de segurança', [
+            ('sonarqubeserver', 'SonarQube'), ('snyk', 'Snyk'), ('trivy', 'Trivy'),
+        ]),
+        ('Entrega segura', [
+            ('dependabot', 'Dependabot'), ('vault', 'Vault'), ('docker', 'Docker'),
+        ]),
+    ]),
+    ('SOC e monitoramento', '#ffc784', [
+        ('SIEM e painéis', [
+            ('wazuh', 'Wazuh'), ('datadog', 'Datadog Cloud SIEM'), ('grafana', 'Grafana'),
+        ]),
+        ('Logs e eventos', [
+            ('splunk', 'Splunk'), ('elasticstack', 'Elastic Stack'), ('graylog', 'Graylog'),
+        ]),
+        ('Detecção e análise', [
+            ('snort', 'Snort'), ('falco', 'Falco'), ('virustotal', 'VirusTotal'),
+        ]),
+        ('Métricas e alertas', [
+            ('prometheus', 'Prometheus'), ('netdata', 'Netdata'), ('pagerduty', 'PagerDuty'),
+        ]),
     ]),
 ]
 
-soc_categories = [
-    ('SIEM e painéis', [
-        ('wazuh', 'Wazuh'), ('datadog', 'Datadog Cloud SIEM'), ('grafana', 'Grafana'),
-    ]),
-    ('Logs e eventos', [
-        ('splunk', 'Splunk'), ('elasticstack', 'Elastic Stack'), ('graylog', 'Graylog'),
-    ]),
-    ('Detecção e análise', [
-        ('snort', 'Snort'), ('falco', 'Falco'), ('virustotal', 'VirusTotal'),
-    ]),
-    ('Métricas e alertas', [
-        ('prometheus', 'Prometheus'), ('netdata', 'Netdata'), ('pagerduty', 'PagerDuty'),
-    ]),
-]
 
-
-def security_icon(slug, label, x, y, size):
-    icon = (OUT.parent/'icons/security'/f'{slug}.svg').read_text()
+def stack_icon(slug, label, x, y, size):
+    directory = OUT.parent / 'icons'
+    path = directory / f'{slug}.svg'
+    if not path.exists():
+        path = directory / 'security' / path.name
+    icon = path.read_text()
+    view_box = fromstring(icon).attrib["viewBox"]
     paths = icon.split('>', 1)[1].split('</svg>')[0]
     # The Splunk wordmark is much wider than it is tall.
     size_px = 82 if slug == 'splunk' else 44
-    mark = (f'<g transform="translate({x-size_px//2} {y+22-size_px//2}) scale({size_px/24:.5f})" '
-            f'fill="#e2eeee" color="#e2eeee">{paths}</g>')
+    mark = (f'<svg x="{x-size_px//2}" y="{y+22-size_px//2}" width="{size_px}" height="{size_px}" '
+            f'viewBox="{view_box}" fill="#e2eeee" color="#e2eeee">{paths}</svg>')
     return mark + text(x, y+69, label, size, MUTED, align='middle')
 
 
-def security_section(heading, color, tools, top, width, mobile):
-    cols = min(len(tools), 3 if mobile else 6)
-    section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>'
+def stack_section(heading, color, categories, top, width, mobile):
+    section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>' if top else ''
     section += text(26, top+45, heading, 26, color, heading=True)
-    for i, (slug, label) in enumerate(tools):
-        row, col = divmod(i, cols)
-        x = round(18 + (col+.5)*(width-36)/cols)
-        y = top + 75 + row*99
-        section += security_icon(slug, label, x, y, 17 if mobile else 16)
-    return section, top + 76 + ((len(tools)+cols-1)//cols)*99
-
-
-def soc_section(top, width, mobile):
-    section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>'
-    section += text(26, top+45, 'SOC e monitoramento', 26, '#ffc784', heading=True)
+    if not top:
+        section += text(width-26, 43, '$ ls ~/stack', 17, MINT, align='end')
     left = 18 if mobile else 258
     y = top+65
-    for category, tools in soc_categories:
-        section += text(26, y+(19 if mobile else 47), category, 19, WHITE)
+    for category, tools in categories:
+        rows = (len(tools)+2)//3
+        section += text(26, y+(19 if mobile else 47+53*(rows-1)), category, 19, WHITE)
         if mobile:
             y += 40
         for i, (slug, label) in enumerate(tools):
-            x = round(left + (i+.5)*(width-18-left)/len(tools))
-            section += security_icon(slug, label, x, y+6, 17 if mobile else 16)
-        y += 106
+            row, col = divmod(i, 3)
+            x = round(left + (col+.5)*(width-18-left)/3)
+            section += stack_icon(slug, label, x, y+6+row*106, 17 if mobile else 16)
+        y += rows*106
     return section, y
 
 
+def stack_description():
+    parts = []
+    for heading, _, categories in stack:
+        parts.append(heading)
+        for category, tools in categories:
+            parts.append(category + ': ' + ', '.join(label for _, label in tools))
+    return '. '.join(parts) + '.'
+
+
 for small in (False, True):
-    cols, w = (5,560) if small else (9,880)
-    body = text(26,45,'Tecnologias',30,heading=True)
-    body += text(w-26,43,'$ ls ~/stack',17,MINT,align='end')
-    for i, (name,label) in enumerate(zip(icons,labels,strict=True)):
-        icon = (OUT.parent/'icons'/f'{name}.svg').read_text()
-        paths = icon.split('>',1)[1].split('</svg>')[0]
-        row, col = divmod(i,cols)
-        last = min(cols,len(icons)-row*cols)
-        x = w/2 + (col-(last-1)/2)*(107 if small else 94)
-        y = 82+row*99
-        body += f'<g transform="translate({x-22} {y}) scale(.344)" fill="#e2eeee"><title>{label}</title>{paths}</g>'
-        body += text(x,y+69,label,16 if small else 14,MUTED,align='middle')
-    height = y+102
-    title = 'Tecnologias: ' + ', '.join(labels)
-    for heading, color, tools in security_groups:
-        section, height = security_section(heading, color, tools, height, w, small)
+    width = 560 if small else 880
+    height = 0
+    body = ''
+    for heading, color, categories in stack:
+        section, height = stack_section(heading, color, categories, height, width, small)
         body += section
-        title += '. ' + heading + ': ' + ', '.join(label for _, label in tools)
-    soc, height = soc_section(height, w, small)
-    title += '. SOC e monitoramento. ' + '. '.join(
-        category + ': ' + ', '.join(label for _, label in items)
-        for category, items in soc_categories
-    )
-    card('stack-soc-sm' if small else 'stack-soc', title, height, body+soc, w)
+    card('stack-categories-sm' if small else 'stack-categories', stack_description(), height, body, width)
+
 
 # A paper plane flies back out over the water.
 p = Pixels()
