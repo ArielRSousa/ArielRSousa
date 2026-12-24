@@ -11,7 +11,7 @@
   <a href="https://github.com/ArielRSousa/Citadel-Index"><img src="./src/ascii/proj-citadel.svg" width="100%" alt="Citadel-Index — catálogo de Ricks e Mortys com busca e interface temática responsiva, em TypeScript." /></a>
   <a href="https://github.com/ArielRSousa/moneyCash"><img src="./src/ascii/proj-moneycash.svg" width="100%" alt="moneyCash — controle de ganhos, gastos e saldo, com relatórios e chatbot em Python e Streamlit." /></a>
   <a href="https://github.com/ArielRSousa/BatePontoBot-Discord"><img src="./src/ascii/proj-bateponto.svg" width="100%" alt="BatePontoBot-Discord — registro de horários com slash commands, relatórios e MongoDB." /></a>
-  <img src="./src/ascii/stack.svg" width="100%" alt="Tecnologias: Java, Python, JavaScript, HTML, CSS, Django, React, Node.js, Git, MySQL e Linux." />
+  <img src="./src/ascii/stack.svg" width="100%" alt="Tecnologias: Rust, Go, C#, Java, Python, TypeScript, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Django, .NET, Node.js, Bun, Streamlit, discord.js, pandas, MySQL, MongoDB, Supabase, Prisma, Bash, Linux, Git, GitHub Actions." />
 </p>
 
 <p align="center">

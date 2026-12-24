@@ -114,13 +114,21 @@ for index, (slug, title, line1, line2, stack) in enumerate(projects):
     body += text(300, 130, line1, 15) + text(300, 155, line2, 15)
     body += text(300, 194, stack.lower().replace(' / ', ' · '), 14, '#a3afa6')
     card('proj-'+slug, title+' — '+line1+' '+line2, 218, body)
-body = header('[03] $ ls ~/stack', '11 itens')
-icons = 'java python javascript html5 css3 django react nodejs git mysql linux'.split()
-for i, name in enumerate(icons):
+icons = (
+    'rust go csharp java python typescript javascript html5 css3 '
+    'react nextjs tailwindcss django dotnetcore nodejs bun streamlit discordjs '
+    'pandas mysql mongodb supabase prisma bash linux git githubactions'
+).split()
+labels = "Rust Go C# Java Python TypeScript JavaScript HTML5 CSS3 React Next.js Tailwind Django .NET Node.js Bun Streamlit discord.js pandas MySQL MongoDB Supabase Prisma Bash Linux Git Actions".split()
+body = header('[03] $ ls ~/stack', f'{len(icons)} itens')
+for i, (name, label) in enumerate(zip(icons, labels, strict=True)):
     icon = (OUT.parent/'icons'/f'{name}.svg').read_text()
     paths = icon.split('>', 1)[1].split('</svg>')[0]
-    body += f'<g transform="translate({47+i*74} 77) scale(.36)" fill="#eeeeee"><title>{name}</title>{paths}</g>'
-card('stack', 'Tecnologias: Java, Python, JavaScript, HTML, CSS, Django, React, Node.js, Git, MySQL e Linux', 154, body)
+    row, col = divmod(i, 9)
+    x, y = 64 + col*94, 72 + row*98
+    body += f'<g transform="translate({x-22} {y}) scale(.344)" fill="#eeeeee"><title>{label}</title>{paths}</g>'
+    body += f'<text x="{x}" y="{y+67}" text-anchor="middle" fill="#b0bbb4" font-size="13">{label}</text>'
+card('stack', 'Tecnologias: ' + ', '.join(labels), 363, body)
 body = header('[05] ~/contato', '-- EOF --')
 body += ascii_art(['.-----------------.','| >.           .< |','|    >.     .<    |','|   .   > <   .   |','| .             . |', "'-----------------'"])
 body += text(300, 101, 'bora conversar?', 32, '#fafafa')
