@@ -23,7 +23,7 @@ No Ceará, participo do desenvolvimento do **Tech Fortaleza** e do portal da **C
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 720px)" srcset="./src/ascii/stack-sm.svg?v=orla1" /><img src="./src/ascii/stack.svg?v=orla1" width="100%" alt="Tecnologias: Rust, Go, C#, Java, Python, TypeScript, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Django, .NET, Node.js, Bun, Streamlit, discord.js, pandas, MySQL, MongoDB, Supabase, Prisma, Bash, Linux, Git, GitHub Actions." /></picture>
+  <picture><source media="(max-width: 720px)" srcset="./src/ascii/stack-sm.svg?v=orla2" /><img src="./src/ascii/stack.svg?v=orla2" width="100%" alt="Tecnologias: Rust, Go, C#, Java, Python, TypeScript, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Django, .NET, Node.js, Bun, Streamlit, discord.js, pandas, MySQL, MongoDB, Supabase, Prisma, Bash, Linux, Git, GitHub Actions. Segurança e pentest: Burp Suite, ZAP, Nmap, Metasploit, Wireshark e Kali Linux. DevSecOps: SonarQube, Snyk, Trivy, Dependabot, Vault e Docker." /></picture>
 </p>
 
 <p align="center">

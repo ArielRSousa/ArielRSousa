@@ -208,6 +208,34 @@ icons = (
 ).split()
 labels = "Rust Go C# Java Python TypeScript JavaScript HTML5 CSS3 React Next.js Tailwind Django .NET Node.js Bun Streamlit discord.js pandas MySQL MongoDB Supabase Prisma Bash Linux Git Actions".split()
 
+security_groups = [
+    ('Segurança e pentest', MINT, [
+        ('burpsuite', 'Burp Suite'), ('zap', 'ZAP'), ('nmap', 'Nmap'),
+        ('metasploit', 'Metasploit'), ('wireshark', 'Wireshark'), ('kalilinux', 'Kali Linux'),
+    ]),
+    ('DevSecOps', '#c6b3ff', [
+        ('sonarqubeserver', 'SonarQube'), ('snyk', 'Snyk'), ('trivy', 'Trivy'),
+        ('dependabot', 'Dependabot'), ('vault', 'Vault'), ('docker', 'Docker'),
+    ]),
+]
+
+
+def security_section(heading, color, tools, top, width, mobile):
+    cols = 3 if mobile else 6
+    section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>'
+    section += text(26, top+45, heading, 26, color, heading=True)
+    for i, (slug, label) in enumerate(tools):
+        icon = (OUT.parent/'icons/security'/f'{slug}.svg').read_text()
+        paths = icon.split('>', 1)[1].split('</svg>')[0]
+        row, col = divmod(i, cols)
+        x = round(18 + (col+.5)*(width-36)/cols)
+        y = top + 75 + row*99
+        section += (f'<g transform="translate({x-22} {y}) scale({44/24:.5f})" '
+                    f'fill="#e2eeee" color="#e2eeee">{paths}</g>')
+        section += text(x, y+69, label, 17 if mobile else 16, MUTED, align='middle')
+    return section, top + 76 + ((len(tools)+cols-1)//cols)*99
+
+
 for small in (False, True):
     cols, w = (5,560) if small else (9,880)
     body = text(26,45,'Tecnologias',30,heading=True)
@@ -221,7 +249,13 @@ for small in (False, True):
         y = 82+row*99
         body += f'<g transform="translate({x-22} {y}) scale(.344)" fill="#e2eeee"><title>{label}</title>{paths}</g>'
         body += text(x,y+69,label,16 if small else 14,MUTED,align='middle')
-    card('stack-sm' if small else 'stack', 'Tecnologias: '+', '.join(labels), y+102,body,w)
+    height = y+102
+    title = 'Tecnologias: ' + ', '.join(labels)
+    for heading, color, tools in security_groups:
+        section, height = security_section(heading, color, tools, height, w, small)
+        body += section
+        title += '. ' + heading + ': ' + ', '.join(label for _, label in tools)
+    card('stack-sm' if small else 'stack', title, height, body, w)
 
 # A paper plane flies back out over the water.
 p = Pixels()
