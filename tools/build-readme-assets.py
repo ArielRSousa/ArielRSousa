@@ -90,11 +90,14 @@ for name in ['github', 'linkedin', 'email', 'instagram']:
     card('btn-'+name, name+' ↗', 48, button, 190)
 
 projects = [
- ('watranscribe', 'WATranscribe', 'Seus áudios do WhatsApp, por escrito.', 'Sem login extra, token ou API key.', 'JAVASCRIPT / WHATSAPP'),
- ('citadel', 'Citadel-Index', 'Um catálogo para explorar Ricks e Mortys do multiverso.', 'Busca e navegação em uma interface temática e responsiva.', 'TYPESCRIPT / WEB'),
- ('moneycash', 'moneyCash', 'Ganhos, gastos e saldo em um só lugar.', 'Relatórios financeiros e chatbot em um app Streamlit.', 'PYTHON / STREAMLIT'),
- ('bateponto', 'BatePontoBot-Discord', 'Registro de entrada e saída direto no Discord.', 'Slash commands, relatórios, logs e armazenamento no MongoDB.', 'JAVASCRIPT / DISCORD / MONGODB'),
+    ('techfortaleza', 'Tech Fortaleza', 'Encontre eventos de tecnologia no Ceará.', 'Explore meetups, oficinas e comunidades locais.', 'eventos / comunidades', ['  |        |  ', '+-+--------+-+', '|  seg  qua  |', '|   12  [14] |', '+------------+', '  Fortaleza   ']),
+    ('codace', 'CODA.CE', 'Site da comunidade de desenvolvedores do Ceará.', 'Reúne eventos, trilhas de estudo e projetos em grupo.', 'comunidade / front-end', ['    < / >    ', '       |      ', '  +----+----+ ', '  |    |    | ', ' (o)  (o)  (o)', '   coda.ce   ']),
+    ('watranscribe', 'WATranscribe', 'Transcreve mensagens de voz do WhatsApp.', 'Dispensa login extra, token e chave de API.', 'javascript / whatsapp', ['       |       ', '    |  | |   | ', ' .|||||||||.|||. ', '    |  | |   | ', '       |       ', '  > transcrever_ ']),
+    ('cleaner', 'ChatGPT Cleaner', 'Busca e filtra conversas do ChatGPT por projeto.', 'Permite arquivar e restaurar várias de uma vez.', 'fork / javascript / userscript', ['+----------------+', '| / buscar_      |', '| [x] conversa 1 |', '| [ ] conversa 2 |', '| [x] conversa 3 |', '+----------------+']),
+    ('linkedin', 'Linkedin-Bot', 'Automatiza a busca de perfis no LinkedIn', 'e o envio de convites personalizados.', 'python / automação', ['  (o)     (o)  ', '     .   .     ', '      [in]     ', '     .   .     ', '  (o)     (o)  ', '   conexões    ']),
+    ('keylogger', 'webhook-keylogger', 'Projeto de estudo sobre registro de teclas', 'e riscos à privacidade.', 'python / segurança', ['+-----------------+', '| [Q] [W] [E] [R] |', '| [A] [S] [D] [F] |', '|   [________]    |', '+-----------------+', '    privacidade   ']),
 ]
+
 def header(path, action):
     return (text(24, 29, path, 15, '#a6aca7') +
             text(854-len(action)*9, 29, action, 15, GREEN) +
@@ -107,14 +110,9 @@ def ascii_art(lines):
         result += text(151-len(line)*4.5, 88+i*17, line.replace(' ', chr(160)), 15, '#cce5ca') + '</g>'
     return result + '</g>'
 
-art = [
-    ['       |       ', '    |  | |   | ', ' .|||||||||.|||. ', '    |  | |   | ', '       |       ', '  > transcrever_ '],
-    [' .--------.', '.-: .--. :-.', '( ( ( @ ) ) )', ' `-: `--´ :-´', ' `--------´', '[ C-137 ]'],
-    ['             ## ', '          ## ## ', '    ##    ## ## ', ' ## ## ## ## ## ', ' -------------- ', '   $ saldo      '],
-    [' .-------. ', '/    |    \\', '|    +--- |', '\\         /', ' `-------´ ', '/registrar'],
-]
-for index, (slug, title, line1, line2, stack) in enumerate(projects):
-    body = header('[02] ~/'+title.lower(), 'abrir ↗') + ascii_art(art[index])
+for slug, title, line1, line2, stack, illustration in projects:
+    action = 'visitar ↗' if slug in ('techfortaleza', 'codace') else 'repositório ↗'
+    body = header('[02] ~/'+slug, action) + ascii_art(illustration)
     body += text(300, 94, title, 27, '#fafafa')
     body += text(300, 130, line1, 15) + text(300, 155, line2, 15)
     body += text(300, 194, stack.lower().replace(' / ', ' · '), 14, '#a3afa6')

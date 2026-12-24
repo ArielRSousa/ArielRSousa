@@ -7,10 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ArielRSousa/WATranscribe"><img src="./src/ascii/proj-watranscribe.svg" width="100%" alt="WATranscribe — seus áudios do WhatsApp, por escrito. Sem login extra, token ou API key." /></a>
-  <a href="https://github.com/ArielRSousa/Citadel-Index"><img src="./src/ascii/proj-citadel.svg" width="100%" alt="Citadel-Index — catálogo de Ricks e Mortys com busca e interface temática responsiva, em TypeScript." /></a>
-  <a href="https://github.com/ArielRSousa/moneyCash"><img src="./src/ascii/proj-moneycash.svg" width="100%" alt="moneyCash — controle de ganhos, gastos e saldo, com relatórios e chatbot em Python e Streamlit." /></a>
-  <a href="https://github.com/ArielRSousa/BatePontoBot-Discord"><img src="./src/ascii/proj-bateponto.svg" width="100%" alt="BatePontoBot-Discord — registro de horários com slash commands, relatórios e MongoDB." /></a>
+  <a href="https://techfortaleza.com.br/"><img src="./src/ascii/proj-techfortaleza.svg?v=2" width="100%" alt="Tech Fortaleza — Encontre eventos de tecnologia no Ceará. Explore meetups, oficinas e comunidades locais." /></a>
+  <a href="https://coda-ce.com.br/"><img src="./src/ascii/proj-codace.svg?v=2" width="100%" alt="CODA.CE — Site da comunidade de desenvolvedores do Ceará. Reúne eventos, trilhas de estudo e projetos em grupo." /></a>
+  <a href="https://github.com/ArielRSousa/WATranscribe"><img src="./src/ascii/proj-watranscribe.svg?v=2" width="100%" alt="WATranscribe — Transcreve mensagens de voz do WhatsApp. Dispensa login extra, token e chave de API." /></a>
+  <a href="https://github.com/ArielRSousa/chatgpt-cleaner"><img src="./src/ascii/proj-cleaner.svg?v=2" width="100%" alt="ChatGPT Cleaner (fork) — Busca e filtra conversas do ChatGPT por projeto. Permite arquivar e restaurar várias de uma vez." /></a>
+  <a href="https://github.com/ArielRSousa/Linkedin-Bot"><img src="./src/ascii/proj-linkedin.svg?v=2" width="100%" alt="Linkedin-Bot — Automatiza a busca de perfis no LinkedIn e o envio de convites personalizados." /></a>
+  <a href="https://github.com/ArielRSousa/webhook-keylogger"><img src="./src/ascii/proj-keylogger.svg?v=2" width="100%" alt="webhook-keylogger — Projeto de estudo sobre registro de teclas e riscos à privacidade." /></a>
   <img src="./src/ascii/stack.svg" width="100%" alt="Tecnologias: Rust, Go, C#, Java, Python, TypeScript, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Django, .NET, Node.js, Bun, Streamlit, discord.js, pandas, MySQL, MongoDB, Supabase, Prisma, Bash, Linux, Git, GitHub Actions." />
 </p>
 

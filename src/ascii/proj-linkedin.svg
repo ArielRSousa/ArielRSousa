@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="218" viewBox="0 0 880 218" role="img" aria-labelledby="title">
+<title id="title">Linkedin-Bot — Automatiza a busca de perfis no LinkedIn e o envio de convites personalizados.</title>
+<style>
+text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.rain{animation:rain 12s linear infinite}
+.reveal{animation:reveal 12s steps(56,end) infinite}
+.boot{animation:boot 12s steps(1,end) infinite}
+.flow{animation:flow 2s linear infinite}
+.pulse{animation:pulse 3s ease-in-out infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes rain{to{transform:translateY(740px)}}
+@keyframes reveal{0%,8%{width:0}38%,92%{width:796px}100%{width:0}}
+@keyframes boot{0%,8%{opacity:0}10%,94%{opacity:1}100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{50%{opacity:.35}}
+.tile{animation:wave 6s ease-in-out infinite}
+@keyframes wave{0%,18%,100%{fill:#f2f3f2}8%{fill:#89de80;transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.cursor,.rain,.reveal,.boot,.flow,.pulse,.tile{animation:none}.reveal{width:796px}}
+</style>
+<rect x=".5" y=".5" width="879" height="217" rx="10" fill="#0b0c0c" stroke="#292d2b"/>
+<text x="24" y="29" font-size="15" fill="#a6aca7">[02] ~/linkedin</text><text x="737" y="29" font-size="15" fill="#a6ef97">repositório ↗</text><path d="M1 46H879" stroke="#252927"/><g xml:space="preserve"><g class="pulse" style="animation-delay:-0.0s"><text x="83.5" y="88" font-size="15" fill="#cce5ca">  (o)     (o)  </text></g><g class="pulse" style="animation-delay:-0.19s"><text x="83.5" y="105" font-size="15" fill="#cce5ca">     .   .     </text></g><g class="pulse" style="animation-delay:-0.38s"><text x="83.5" y="122" font-size="15" fill="#cce5ca">      [in]     </text></g><g class="pulse" style="animation-delay:-0.5700000000000001s"><text x="83.5" y="139" font-size="15" fill="#cce5ca">     .   .     </text></g><g class="pulse" style="animation-delay:-0.76s"><text x="83.5" y="156" font-size="15" fill="#cce5ca">  (o)     (o)  </text></g><g class="pulse" style="animation-delay:-0.95s"><text x="83.5" y="173" font-size="15" fill="#cce5ca">   conexões    </text></g></g><text x="300" y="94" font-size="27" fill="#fafafa">Linkedin-Bot</text><text x="300" y="130" font-size="15" fill="#dddedd">Automatiza a busca de perfis no LinkedIn</text><text x="300" y="155" font-size="15" fill="#dddedd">e o envio de convites personalizados.</text><text x="300" y="194" font-size="14" fill="#a3afa6">python · automação</text>
+</svg>
