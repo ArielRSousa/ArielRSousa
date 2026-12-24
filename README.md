@@ -11,6 +11,8 @@
 
 Sou **Desenvolvedor Full Stack** e **Analista de Segurança**, com foco em **DevSecOps** e **pentest**. Desenvolvo aplicações web, APIs e automações. Nas revisões de código, avalio como as integrações tratam dados sensíveis e protegem credenciais.
 
+Em um **Centro de Operações de Segurança (SOC)**, trabalhei com Wazuh e Datadog Cloud SIEM na análise de eventos e usei o Grafana para monitorar métricas.
+
 No Ceará, participo do desenvolvimento do **Tech Fortaleza** e do portal da **CODA.CE**.
 
 <p align="center">
@@ -23,7 +25,7 @@ No Ceará, participo do desenvolvimento do **Tech Fortaleza** e do portal da **C
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 720px)" srcset="./src/ascii/stack-sm.svg?v=orla2" /><img src="./src/ascii/stack.svg?v=orla2" width="100%" alt="Tecnologias: Rust, Go, C#, Java, Python, TypeScript, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Django, .NET, Node.js, Bun, Streamlit, discord.js, pandas, MySQL, MongoDB, Supabase, Prisma, Bash, Linux, Git, GitHub Actions. Segurança e pentest: Burp Suite, ZAP, Nmap, Metasploit, Wireshark e Kali Linux. DevSecOps: SonarQube, Snyk, Trivy, Dependabot, Vault e Docker." /></picture>
+  <picture><source media="(max-width: 720px)" srcset="./src/ascii/stack-sm.svg?v=orla3" /><img src="./src/ascii/stack.svg?v=orla3" width="100%" alt="Tecnologias: Rust, Go, C#, Java, Python, TypeScript, JavaScript, HTML5, CSS3, React, Next.js, Tailwind CSS, Django, .NET, Node.js, Bun, Streamlit, discord.js, pandas, MySQL, MongoDB, Supabase, Prisma, Bash, Linux, Git, GitHub Actions. Segurança e pentest: Burp Suite, ZAP, Nmap, Metasploit, Wireshark e Kali Linux. DevSecOps: SonarQube, Snyk, Trivy, Dependabot, Vault e Docker. SOC e monitoramento: Wazuh, Datadog Cloud SIEM e Grafana." /></picture>
 </p>
 
 <p align="center">

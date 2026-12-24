@@ -217,11 +217,14 @@ security_groups = [
         ('sonarqubeserver', 'SonarQube'), ('snyk', 'Snyk'), ('trivy', 'Trivy'),
         ('dependabot', 'Dependabot'), ('vault', 'Vault'), ('docker', 'Docker'),
     ]),
+    ('SOC e monitoramento', '#ffc784', [
+        ('wazuh', 'Wazuh'), ('datadog', 'Datadog Cloud SIEM'), ('grafana', 'Grafana'),
+    ]),
 ]
 
 
 def security_section(heading, color, tools, top, width, mobile):
-    cols = 3 if mobile else 6
+    cols = min(len(tools), 3 if mobile else 6)
     section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>'
     section += text(26, top+45, heading, 26, color, heading=True)
     for i, (slug, label) in enumerate(tools):

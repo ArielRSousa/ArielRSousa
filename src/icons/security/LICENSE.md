@@ -1,6 +1,8 @@
 Simple Icons — https://github.com/simple-icons/simple-icons/tree/8bfa5320cbdd23ae5160ec5bb74e8464d1f48480
 
-All SVGs in this directory except Nmap and Docker come from Simple Icons. Nmap uses a custom illustration. Docker uses Devicon (see ../LICENSE).
+All SVGs in this directory except Nmap, Docker and Wazuh come from Simple Icons. Nmap uses a custom illustration. Docker uses Devicon (see ../LICENSE).
+
+Wazuh icon from [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons/blob/main/svg/wazuh.svg), adapted to monochrome and a 24-unit viewBox. See [Apache License 2.0](./LICENSE-dashboard-icons.txt).
 
 # CC0 1.0 Universal
 
