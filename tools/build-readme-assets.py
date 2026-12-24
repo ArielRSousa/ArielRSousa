@@ -223,20 +223,55 @@ security_groups = [
 ]
 
 
+soc_references = [
+    ('Logs e eventos', [
+        ('splunk', 'Splunk'), ('elasticstack', 'Elastic Stack'), ('graylog', 'Graylog'),
+    ]),
+    ('Detecção e análise', [
+        ('snort', 'Snort'), ('falco', 'Falco'), ('virustotal', 'VirusTotal'),
+    ]),
+    ('Métricas e alertas', [
+        ('prometheus', 'Prometheus'), ('netdata', 'Netdata'), ('pagerduty', 'PagerDuty'),
+    ]),
+]
+
+
+def security_icon(slug, label, x, y, size):
+    icon = (OUT.parent/'icons/security'/f'{slug}.svg').read_text()
+    paths = icon.split('>', 1)[1].split('</svg>')[0]
+    # The Splunk wordmark is much wider than it is tall.
+    size_px = 82 if slug == 'splunk' else 44
+    mark = (f'<g transform="translate({x-size_px//2} {y+22-size_px//2}) scale({size_px/24:.5f})" '
+            f'fill="#e2eeee" color="#e2eeee">{paths}</g>')
+    return mark + text(x, y+69, label, size, MUTED, align='middle')
+
+
 def security_section(heading, color, tools, top, width, mobile):
     cols = min(len(tools), 3 if mobile else 6)
     section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>'
     section += text(26, top+45, heading, 26, color, heading=True)
     for i, (slug, label) in enumerate(tools):
-        icon = (OUT.parent/'icons/security'/f'{slug}.svg').read_text()
-        paths = icon.split('>', 1)[1].split('</svg>')[0]
         row, col = divmod(i, cols)
         x = round(18 + (col+.5)*(width-36)/cols)
         y = top + 75 + row*99
-        section += (f'<g transform="translate({x-22} {y}) scale({44/24:.5f})" '
-                    f'fill="#e2eeee" color="#e2eeee">{paths}</g>')
-        section += text(x, y+69, label, 17 if mobile else 16, MUTED, align='middle')
+        section += security_icon(slug, label, x, y, 17 if mobile else 16)
     return section, top + 76 + ((len(tools)+cols-1)//cols)*99
+
+
+def reference_section(top, width, mobile):
+    section = f'<path d="M26 {top}H{width-26}" stroke="#23374a"/>'
+    section += text(26, top+45, 'Ferramentas de referência em SOC', 25, '#92c6ff', heading=True)
+    left = 18 if mobile else 258
+    y = top+65
+    for category, tools in soc_references:
+        section += text(26, y+(19 if mobile else 47), category, 19, WHITE)
+        if mobile:
+            y += 40
+        for i, (slug, label) in enumerate(tools):
+            x = round(left + (i+.5)*(width-18-left)/len(tools))
+            section += security_icon(slug, label, x, y+6, 17 if mobile else 16)
+        y += 106
+    return section, y
 
 
 for small in (False, True):
@@ -258,7 +293,12 @@ for small in (False, True):
         section, height = security_section(heading, color, tools, height, w, small)
         body += section
         title += '. ' + heading + ': ' + ', '.join(label for _, label in tools)
-    card('stack-tools-sm' if small else 'stack-tools', title, height, body, w)
+    references, height = reference_section(height, w, small)
+    title += '. Referências para SOC. ' + '. '.join(
+        category + ': ' + ', '.join(label for _, label in items)
+        for category, items in soc_references
+    )
+    card('stack-soc-sm' if small else 'stack-soc', title, height, body+references, w)
 
 # A paper plane flies back out over the water.
 p = Pixels()
