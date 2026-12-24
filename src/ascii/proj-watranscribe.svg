@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="124" viewBox="0 0 880 124" role="img" aria-labelledby="title">
-<title id="title">WATranscribe — Transcreve áudios do WhatsApp sem login extra.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="147" viewBox="0 0 880 147" role="img" aria-labelledby="title">
+<title id="title">WATranscribe — Extensão que transcreve áudios no WhatsApp Web com Whisper. A API protege a chave no servidor e controla cotas com Redis.</title>
 <style>
 text {font-family:'DejaVu Sans Mono',Consolas,monospace}
 .heading {font-family:Arial,'Liberation Sans',sans-serif;font-weight:700;letter-spacing:-1px}
@@ -7,10 +7,10 @@ text {font-family:'DejaVu Sans Mono',Consolas,monospace}
 .meter{animation:level 1.8s ease-in-out infinite;transform-origin:0 10px}@keyframes level{50%{transform:scaleY(.38)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<defs><clipPath id="frame"><rect width="880" height="124" rx="16"/></clipPath></defs>
+<defs><clipPath id="frame"><rect width="880" height="147" rx="16"/></clipPath></defs>
 <g clip-path="url(#frame)">
-<rect x="0" y="0" width="880" height="124" fill="#0a1625"/>
-<g transform="translate(34 30) scale(3)"><g class="meter" style="animation-delay:0.0s"><rect x="0" y="8" width="2" height="4" fill="#74efb4"/></g><g class="meter" style="animation-delay:-0.23s"><rect x="3" y="5" width="2" height="10" fill="#74efb4"/></g><g class="meter" style="animation-delay:-0.46s"><rect x="6" y="2" width="2" height="16" fill="#74efb4"/></g><g class="meter" style="animation-delay:-0.6900000000000001s"><rect x="9" y="6" width="2" height="8" fill="#74efb4"/></g><g class="meter" style="animation-delay:-0.92s"><rect x="12" y="0" width="2" height="20" fill="#74efb4"/></g><g class="meter" style="animation-delay:-1.1500000000000001s"><rect x="15" y="4" width="2" height="12" fill="#74efb4"/></g><g class="meter" style="animation-delay:-1.3800000000000001s"><rect x="18" y="7" width="2" height="6" fill="#74efb4"/></g><g class="meter" style="animation-delay:-1.61s"><rect x="21" y="9" width="2" height="2" fill="#74efb4"/></g></g><text x="138" y="54" font-size="30" fill="#f6f7e9" class="heading" text-anchor="start">WATranscribe</text><path transform="translate(827 42)" d="M0 13L13 0M1 0H13V12" stroke="#74efb4" stroke-width="2" fill="none"/><text x="138" y="90" font-size="18" fill="#f6f7e9" class="mono" text-anchor="start">Transcreve áudios do WhatsApp sem login extra.</text>
+<rect x="0" y="0" width="880" height="147" fill="#0a1625"/>
+<g transform="translate(34 43) scale(3)"><g class="meter" style="animation-delay:0.0s"><rect x="0" y="8" width="2" height="4" fill="#74efb4"/></g><g class="meter" style="animation-delay:-0.23s"><rect x="3" y="5" width="2" height="10" fill="#74efb4"/></g><g class="meter" style="animation-delay:-0.46s"><rect x="6" y="2" width="2" height="16" fill="#74efb4"/></g><g class="meter" style="animation-delay:-0.6900000000000001s"><rect x="9" y="6" width="2" height="8" fill="#74efb4"/></g><g class="meter" style="animation-delay:-0.92s"><rect x="12" y="0" width="2" height="20" fill="#74efb4"/></g><g class="meter" style="animation-delay:-1.1500000000000001s"><rect x="15" y="4" width="2" height="12" fill="#74efb4"/></g><g class="meter" style="animation-delay:-1.3800000000000001s"><rect x="18" y="7" width="2" height="6" fill="#74efb4"/></g><g class="meter" style="animation-delay:-1.61s"><rect x="21" y="9" width="2" height="2" fill="#74efb4"/></g></g><text x="138" y="54" font-size="30" fill="#f6f7e9" class="heading" text-anchor="start">WATranscribe</text><path transform="translate(827 42)" d="M0 13L13 0M1 0H13V12" stroke="#74efb4" stroke-width="2" fill="none"/><text x="138" y="89" font-size="18" fill="#f6f7e9" class="mono" text-anchor="start">Extensão que transcreve áudios no WhatsApp Web com Whisper. A</text><text x="138" y="115" font-size="18" fill="#f6f7e9" class="mono" text-anchor="start">API protege a chave no servidor e controla cotas com Redis.</text>
 </g>
-<rect x=".5" y=".5" width="879" height="123" rx="16" fill="none" stroke="#23374a"/>
+<rect x=".5" y=".5" width="879" height="146" rx="16" fill="none" stroke="#23374a"/>
 </svg>

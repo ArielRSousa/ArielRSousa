@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./src/ascii/hero.svg?v=orla1" width="100%" alt="Ariel Sousa — desenvolvimento de software, segurança e automação. Jangada à luz da lua na orla de Fortaleza." />
+  <img src="./src/ascii/hero.svg?v=orla2" width="100%" alt="Ariel Sousa — Desenvolvedor Full Stack" />
 </p>
 
 <p align="center">
@@ -9,15 +9,17 @@
   <a href="https://instagram.com/dev.ariels"><img src="./src/ascii/btn-instagram.svg?v=orla1" width="152" alt="Instagram @dev.ariels" /></a>
 </p>
 
-Desenvolvo aplicações web, automatizo tarefas e reviso código com foco em segurança. Também trabalho no Tech Fortaleza e no site da CODA.CE, dois projetos da comunidade de tecnologia do Ceará.
+Desenvolvo **aplicações web, APIs e automações**. Ao revisar código, verifico como as integrações tratam dados sensíveis e protegem credenciais.
+
+No Ceará, participo do desenvolvimento do **Tech Fortaleza** e do portal da **CODA.CE**.
 
 <p align="center">
-  <a href="https://techfortaleza.com.br/"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-techfortaleza-sm.svg?v=orla1" /><img src="./src/ascii/proj-techfortaleza.svg?v=orla1" width="100%" alt="Tech Fortaleza — Encontre eventos de tecnologia no Ceará. Explore meetups, oficinas e comunidades locais." /></picture></a>
-  <a href="https://coda-ce.com.br/"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-codace-sm.svg?v=orla1" /><img src="./src/ascii/proj-codace.svg?v=orla1" width="100%" alt="CODA.CE — Site da comunidade de desenvolvedores do Ceará. Reúne eventos, trilhas de estudo e projetos em grupo." /></picture></a>
-  <a href="https://github.com/ArielRSousa/WATranscribe"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-watranscribe-sm.svg?v=orla1" /><img src="./src/ascii/proj-watranscribe.svg?v=orla1" width="100%" alt="WATranscribe — Transcreve mensagens de voz do WhatsApp. Dispensa login extra, token e chave de API." /></picture></a>
-  <a href="https://github.com/ArielRSousa/chatgpt-cleaner"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-cleaner-sm.svg?v=orla1" /><img src="./src/ascii/proj-cleaner.svg?v=orla1" width="100%" alt="ChatGPT Cleaner (fork) — Busca e filtra conversas do ChatGPT por projeto. Permite arquivar e restaurar várias de uma vez." /></picture></a>
-  <a href="https://github.com/ArielRSousa/Linkedin-Bot"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-linkedin-sm.svg?v=orla1" /><img src="./src/ascii/proj-linkedin.svg?v=orla1" width="100%" alt="Linkedin-Bot — Automatiza a busca de perfis no LinkedIn e o envio de convites personalizados." /></picture></a>
-  <a href="https://github.com/ArielRSousa/webhook-keylogger"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-keylogger-sm.svg?v=orla1" /><img src="./src/ascii/proj-keylogger.svg?v=orla1" width="100%" alt="webhook-keylogger — Projeto de estudo sobre registro de teclas e riscos à privacidade." /></picture></a>
+  <a href="https://techfortaleza.com.br/"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-techfortaleza-sm.svg?v=orla2" /><img src="./src/ascii/proj-techfortaleza.svg?v=orla2" width="100%" alt="Tech Fortaleza — Plataforma para publicar e descobrir eventos de tecnologia no Ceará." /></picture></a>
+  <a href="https://coda-ce.com.br/"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-codace-sm.svg?v=orla2" /><img src="./src/ascii/proj-codace.svg?v=orla2" width="100%" alt="CODA.CE — Portal da comunidade cearense com eventos e projetos de código aberto." /></picture></a>
+  <a href="https://github.com/ArielRSousa/WATranscribe"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-watranscribe-sm.svg?v=orla2" /><img src="./src/ascii/proj-watranscribe.svg?v=orla2" width="100%" alt="WATranscribe — Extensão que transcreve áudios no WhatsApp Web com Whisper. A API protege a chave no servidor e controla cotas com Redis." /></picture></a>
+  <a href="https://github.com/ArielRSousa/chatgpt-cleaner"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-cleaner-sm.svg?v=orla2" /><img src="./src/ascii/proj-cleaner.svg?v=orla2" width="100%" alt="ChatGPT Cleaner (fork) — Script para filtrar conversas por projeto e arquivá-las ou restaurá-las em lote." /></picture></a>
+  <a href="https://github.com/ArielRSousa/Linkedin-Bot"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-linkedin-sm.svg?v=orla2" /><img src="./src/ascii/proj-linkedin.svg?v=orla2" width="100%" alt="LinkedIn Bot — Automação em Python que reutiliza sessões para buscar perfis e enviar convites personalizados." /></picture></a>
+  <a href="https://github.com/ArielRSousa/webhook-keylogger"><picture><source media="(max-width: 720px)" srcset="./src/ascii/proj-keylogger-sm.svg?v=orla2" /><img src="./src/ascii/proj-keylogger.svg?v=orla2" width="100%" alt="webhook-keylogger — Estudo sobre como o registro de teclas pode expor dados pessoais e credenciais." /></picture></a>
 </p>
 
 <p align="center">
@@ -29,5 +31,5 @@ Desenvolvo aplicações web, automatizo tarefas e reviso código com foco em seg
 </p>
 
 <p align="center">
-  <a href="mailto:contatoarielsousa@gmail.com"><img src="./src/ascii/contato.svg?v=orla1" width="100%" alt="Bora conversar? contatoarielsousa@gmail.com" /></a>
+  <a href="mailto:contatoarielsousa@gmail.com"><img src="./src/ascii/contato.svg?v=orla2" width="100%" alt="Contato profissional de Ariel Sousa — contatoarielsousa@gmail.com" /></a>
 </p>

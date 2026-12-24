@@ -1,6 +1,7 @@
 """Generate the profile artwork with Python 3.10+."""
 from html import escape
 from pathlib import Path
+from textwrap import wrap
 
 from coast import Pixels, box, coast, group, lighthouse, workstation, stars
 
@@ -86,8 +87,8 @@ hero += text(47, 51, '@ArielRSousa', 19, MINT)
 hero += nameplate('ARIEL', 84, WHITE, '#a6c4be', '#264256')
 hero += nameplate('SOUSA', 194, MINT, '#30b99b', '#144853')
 hero += group(box(461, 263, 34, 11, MINT), 'cursor')
-hero += text(46, 351, 'Web · Automação · Segurança', 24)
-card('hero', 'Ariel Sousa — web, automação e segurança', 400, hero, defs=defs)
+hero += text(46, 351, 'Desenvolvedor Full Stack', 24)
+card('hero', 'Ariel Sousa — Desenvolvedor Full Stack', 400, hero, defs=defs)
 
 
 def arrow(x, y, color):
@@ -134,10 +135,10 @@ def feature(slug, title, tag, lines, link, art, defs, accent, base, mobile):
 
 for small in (False, True):
     feature('techfortaleza', 'Tech Fortaleza', '01 / EVENTOS',
-            ['Encontre meetups, oficinas e palestras', 'de tecnologia pelo Ceará.'],
+            ['Plataforma para publicar e descobrir', 'eventos de tecnologia no Ceará.'],
             'techfortaleza.com.br', *lighthouse(), '#ffc784', '#241729', small)
     feature('codace', 'CODA.CE', '02 / COMUNIDADE',
-            ['Site da comunidade dev do Ceará, com', 'trilhas de estudo e projetos em grupo.'],
+            ['Portal da comunidade cearense com', 'eventos e projetos de código aberto.'],
             'coda-ce.com.br', workstation(), '', '#c6b3ff', '#1c1836', small)
 
 
@@ -171,21 +172,29 @@ def symbol(index, ink):
 
 
 projects = [
-    ('watranscribe','WATranscribe','Transcreve áudios do WhatsApp sem login extra.', '#74efb4'),
-    ('cleaner','ChatGPT Cleaner','Filtra e arquiva conversas em lote.','#92c6ff'),
-    ('linkedin','Linkedin-Bot','Busca perfis e envia convites personalizados.', '#beabff'),
-    ('keylogger','webhook-keylogger','Estudo sobre registro de teclas e privacidade.', '#ffbb82'),
+    ('watranscribe', 'WATranscribe', '#74efb4',
+     'Extensão que transcreve áudios no WhatsApp Web com Whisper. '
+     'A API protege a chave no servidor e controla cotas com Redis.'),
+    ('cleaner', 'ChatGPT Cleaner', '#92c6ff',
+     'Script para filtrar conversas por projeto e arquivá-las ou restaurá-las em lote.'),
+    ('linkedin', 'LinkedIn Bot', '#beabff',
+     'Automação em Python que reutiliza sessões para buscar perfis e enviar convites personalizados.'),
+    ('keylogger', 'webhook-keylogger', '#ffbb82',
+     'Estudo sobre como o registro de teclas pode expor dados pessoais e credenciais.'),
 ]
-for i,(slug,title,desc,ink) in enumerate(projects):
+for i, (slug, title, ink, desc) in enumerate(projects):
     for small in (False,True):
-        w,h = (560,148) if small else (880,124)
+        lines = wrap(desc, width=46 if small else 63)
+        w = 560 if small else 880
+        h = (116 if small else 95) + 26*len(lines)
         x = 108 if small else 138
-        content = f'<g transform="translate({22 if small else 34} {24 if small else 30}) scale(3)">{symbol(i,ink)}</g>'
+        content = f'<g transform="translate({22 if small else 34} {24 if small else h//2-30}) scale(3)">{symbol(i,ink)}</g>'
         content += text(x,60 if small else 54,title,30,heading=True)
         if i==1:
             content += text(x+251,57 if small else 51,'FORK',16,ink)
         content += arrow(w-53, 42, ink)
-        content += text(24 if small else x,115 if small else 90,desc,18)
+        for j, line in enumerate(lines):
+            content += text(24 if small else x, (112 if small else 89)+26*j, line, 18)
         card('proj-'+slug+('-sm' if small else ''),title+' — '+desc,h,content,w,
              style='.meter{animation:level 1.8s ease-in-out infinite;transform-origin:0 10px}@keyframes level{50%{transform:scaleY(.38)}}')
 
@@ -224,6 +233,6 @@ p.line(176,25,177,30,'#43ae98',2)
 p.line(177,30,182,24,'#43ae98',2)
 trail = '<path d="M112 36 Q122 17 144 28 T174 24" fill="none" stroke="#6fd3b1" stroke-dasharray="2 2" stroke-width=".6"/>'
 plane = pixel_layer(stars(32,115,2,100,35,26) + trail + group(p.svg(),'float'))
-body = plane + text(34,65,'Bora conversar?',39,heading=True)
+body = plane + text(34,65,'Contato profissional',37,heading=True)
 body += text(35,112,'contatoarielsousa@gmail.com',22,MINT)+arrow(417,97,MINT)
 card('contato','Contato de Ariel Sousa',162,body)
