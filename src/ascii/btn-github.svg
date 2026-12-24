@@ -14,8 +14,10 @@ text{font-family:'DejaVu Sans Mono',Consolas,monospace}
 @keyframes boot{0%,8%{opacity:0}10%,94%{opacity:1}100%{opacity:0}}
 @keyframes flow{to{stroke-dashoffset:-24}}
 @keyframes pulse{50%{opacity:.35}}
-@media(prefers-reduced-motion:reduce){.cursor,.rain,.reveal,.boot,.flow,.pulse{animation:none}.reveal{width:796px}}
+.tile{animation:wave 6s ease-in-out infinite}
+@keyframes wave{0%,18%,100%{fill:#f2f3f2}8%{fill:#89de80;transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.cursor,.rain,.reveal,.boot,.flow,.pulse,.tile{animation:none}.reveal{width:796px}}
 </style>
-<rect x=".5" y=".5" width="189" height="47" rx="10" fill="#0b100d" stroke="#27352b"/>
-<text x="20" y="30" font-size="16" fill="#79e359">GitHub ↗</text>
+<rect x=".5" y=".5" width="189" height="47" rx="10" fill="#0b0c0c" stroke="#292d2b"/>
+<text x="24" y="30" font-size="16" fill="#dddedd">&gt; github ↗</text>
 </svg>
