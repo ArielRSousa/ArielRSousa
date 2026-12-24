@@ -1,6 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-labelledby="title">
 <title id="title">Tecnologias: Java, Python, JavaScript, HTML, CSS, Django, React, Node.js, Git, MySQL e Linux</title>
-<style>text{font-family:'DejaVu Sans Mono',Consolas,monospace}.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<style>
+text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.rain{animation:rain 12s linear infinite}
+.reveal{animation:reveal 12s steps(56,end) infinite}
+.boot{animation:boot 12s steps(1,end) infinite}
+.flow{animation:flow 2s linear infinite}
+.pulse{animation:pulse 3s ease-in-out infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes rain{to{transform:translateY(740px)}}
+@keyframes reveal{0%,8%{width:0}38%,92%{width:796px}100%{width:0}}
+@keyframes boot{0%,8%{opacity:0}10%,94%{opacity:1}100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.cursor,.rain,.reveal,.boot,.flow,.pulse{animation:none}.reveal{width:796px}}
+</style>
 <rect x=".5" y=".5" width="879" height="195" rx="10" fill="#0b100d" stroke="#27352b"/>
 <text x="32" y="35" font-size="16" fill="#79e359">$ ls tecnologias/</text><text x="32" y="82" font-size="13" fill="#81927f">LINGUAGENS</text><text x="210" y="82" font-size="17" fill="#c6d0c3">Java · Python · JavaScript · HTML · CSS</text><text x="32" y="122" font-size="13" fill="#81927f">WEB</text><text x="210" y="122" font-size="17" fill="#c6d0c3">Django · React · Node.js</text><text x="32" y="162" font-size="13" fill="#81927f">FERRAMENTAS</text><text x="210" y="162" font-size="17" fill="#c6d0c3">Git · MySQL · Linux</text>
 </svg>

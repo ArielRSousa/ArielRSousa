@@ -1,6 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="208" viewBox="0 0 880 208" role="img" aria-labelledby="title">
 <title id="title">BatePontoBot-Discord — Registro de entrada e saída direto no Discord. Slash commands, relatórios, logs e armazenamento no MongoDB.</title>
-<style>text{font-family:'DejaVu Sans Mono',Consolas,monospace}.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<style>
+text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.rain{animation:rain 12s linear infinite}
+.reveal{animation:reveal 12s steps(56,end) infinite}
+.boot{animation:boot 12s steps(1,end) infinite}
+.flow{animation:flow 2s linear infinite}
+.pulse{animation:pulse 3s ease-in-out infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes rain{to{transform:translateY(740px)}}
+@keyframes reveal{0%,8%{width:0}38%,92%{width:796px}100%{width:0}}
+@keyframes boot{0%,8%{opacity:0}10%,94%{opacity:1}100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.cursor,.rain,.reveal,.boot,.flow,.pulse{animation:none}.reveal{width:796px}}
+</style>
 <rect x=".5" y=".5" width="879" height="207" rx="10" fill="#0b100d" stroke="#27352b"/>
 <text x="32" y="32" font-size="13" fill="#81927f">04 / PROJETO</text><text x="32" y="76" font-size="27" fill="#edf5ea">BatePontoBot-Discord</text><text x="828" y="76" font-size="26" fill="#79e359">↗</text><text x="32" y="113" font-size="17" fill="#c6d0c3">Registro de entrada e saída direto no Discord.</text><text x="32" y="141" font-size="17" fill="#c6d0c3">Slash commands, relatórios, logs e armazenamento no MongoDB.</text><text x="32" y="181" font-size="13" fill="#79e359">JAVASCRIPT / DISCORD / MONGODB</text>
 </svg>

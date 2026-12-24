@@ -1,6 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-labelledby="title">
 <title id="title">Contato: contatoarielsousa@gmail.com</title>
-<style>text{font-family:'DejaVu Sans Mono',Consolas,monospace}.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
+<style>
+text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.rain{animation:rain 12s linear infinite}
+.reveal{animation:reveal 12s steps(56,end) infinite}
+.boot{animation:boot 12s steps(1,end) infinite}
+.flow{animation:flow 2s linear infinite}
+.pulse{animation:pulse 3s ease-in-out infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes rain{to{transform:translateY(740px)}}
+@keyframes reveal{0%,8%{width:0}38%,92%{width:796px}100%{width:0}}
+@keyframes boot{0%,8%{opacity:0}10%,94%{opacity:1}100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.cursor,.rain,.reveal,.boot,.flow,.pulse{animation:none}.reveal{width:796px}}
+</style>
 <rect x=".5" y=".5" width="879" height="149" rx="10" fill="#0b100d" stroke="#27352b"/>
 <text x="32" y="43" font-size="28" fill="#79e359">bora trocar uma ideia?</text><text x="32" y="82" font-size="17" fill="#c6d0c3">Projetos, desenvolvimento ou segurança.</text><text x="32" y="119" font-size="18" fill="#edf5ea">contatoarielsousa@gmail.com</text>
 </svg>
