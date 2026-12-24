@@ -258,7 +258,7 @@ for small in (False, True):
         section, height = security_section(heading, color, tools, height, w, small)
         body += section
         title += '. ' + heading + ': ' + ', '.join(label for _, label in tools)
-    card('stack-sm' if small else 'stack', title, height, body, w)
+    card('stack-tools-sm' if small else 'stack-tools', title, height, body, w)
 
 # A paper plane flies back out over the water.
 p = Pixels()
