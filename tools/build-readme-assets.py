@@ -115,9 +115,12 @@ for index, (slug, title, line1, line2, stack) in enumerate(projects):
     body += text(300, 194, stack.lower().replace(' / ', ' · '), 14, '#a3afa6')
     card('proj-'+slug, title+' — '+line1+' '+line2, 218, body)
 body = header('[03] $ ls ~/stack', '11 itens')
-for y, label, values in [(82, 'LINGUAGENS', 'Java · Python · JavaScript · HTML · CSS'), (122, 'WEB', 'Django · React · Node.js'), (162, 'FERRAMENTAS', 'Git · MySQL · Linux')]:
-    body += text(32, y, label, 13, '#81927f') + text(210, y, values, 17)
-card('stack', 'Tecnologias: Java, Python, JavaScript, HTML, CSS, Django, React, Node.js, Git, MySQL e Linux', 196, body)
+icons = 'java python javascript html5 css3 django react nodejs git mysql linux'.split()
+for i, name in enumerate(icons):
+    icon = (OUT.parent/'icons'/f'{name}.svg').read_text()
+    paths = icon.split('>', 1)[1].split('</svg>')[0]
+    body += f'<g transform="translate({47+i*74} 77) scale(.36)" fill="#eeeeee"><title>{name}</title>{paths}</g>'
+card('stack', 'Tecnologias: Java, Python, JavaScript, HTML, CSS, Django, React, Node.js, Git, MySQL e Linux', 154, body)
 body = header('[05] ~/contato', '-- EOF --')
 body += ascii_art(['.-----------------.','| >.           .< |','|    >.     .<    |','|   .   > <   .   |','| .             . |', "'-----------------'"])
 body += text(300, 101, 'bora conversar?', 32, '#fafafa')

@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ArielRSousa"><img src="https://github-readme-streak-stats.herokuapp.com?user=ArielRSousa&amp;theme=github-dark&amp;hide_border=true" alt="Sequência de contribuições de ArielRSousa no GitHub" /></a>
+  <a href="https://github.com/ArielRSousa"><img src="./src/ascii/contributions.svg" width="100%" alt="Calendário de contribuições de Ariel Sousa no GitHub nos últimos 12 meses em ASCII" /></a>
 </p>
 
 <p align="center">
